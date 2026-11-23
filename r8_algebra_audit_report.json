@@ -1,0 +1,135 @@
+{
+  "gate1_octonion_zorn_x7": {
+    "R_Z_T_Zorn": {
+      "rank": 22,
+      "mismatches": 0,
+      "max_abs": 1,
+      "total_nnz": 174
+    },
+    "R_Zi_half_T_O": {
+      "rank": 22,
+      "mismatches": 0,
+      "denoms_uv": [
+        1
+      ],
+      "denoms_w": [
+        1,
+        2
+      ]
+    },
+    "R_T_X7_zorn": {
+      "rank_Z_B1": 19,
+      "rank_F2": 18,
+      "mismatches": 0
+    }
+  },
+  "gate2_sedenion_16d": {
+    "R_Zi_quarter_T_S": {
+      "rank": 81,
+      "beats_Cariow_122_by": 41,
+      "mismatches_4096": 0,
+      "denoms_uv": [
+        1
+      ],
+      "denoms_w": [
+        1,
+        2,
+        4
+      ]
+    },
+    "R_Fp_1mod4_T_S_81_primes_verified": [
+      5,
+      13,
+      17,
+      29,
+      37,
+      41
+    ],
+    "R_Zquarter_T_S": {
+      "rank": 104,
+      "beats_Cariow_122_by": 18,
+      "mismatches_4096": 0,
+      "denominators": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "gate3_vinberg_e6_pf6": {
+    "W_Q_det_J3_Zorn": {
+      "W": 100,
+      "mismatches_3654": 0
+    },
+    "W_Qi_det_J3_O_Fano": {
+      "W": 100,
+      "mismatches_3654": 0,
+      "denominators_L": [
+        1,
+        2,
+        4
+      ]
+    },
+    "W_Q_Pf6": {
+      "W": 44,
+      "mismatches_680": 0
+    },
+    "W_Qi_det_J3_H": {
+      "W": 44,
+      "beats_Paper2_55_by": 11,
+      "mismatches_680": 0
+    }
+  },
+  "gate4_e6_border_w94": {
+    "W_underline_C_upper_bound": 94,
+    "molien_dim": 166,
+    "full_jacobian_shape": [
+      3654,
+      168
+    ],
+    "three_prime_ranks": {
+      "1000231": 166,
+      "1000273": 166,
+      "1000357": 166
+    }
+  },
+  "gate5_kantorovich_e6": {
+    "count": 0,
+    "note": "No new Round-8 Kantorovich real-algebraic E6 certificate claimed (G112 W=104/105 exhibited Jacobian rank-drop min_sv~1e-17 on Tr(X^3); Paper 2 W_{R cap Q_bar}(det X)<=122 remains standing formally-real record while Gate 3 certifies exact finite W_Q(det_{J_3(Zorn)})<=100 & W_{Q(i)}(det_{J_3(O)})<=100)."
+  },
+  "gate6_e7_quartic_I4": {
+    "nonzero_monomials": 1036,
+    "catalecticant_rank_Cat2": 1596,
+    "e7_symbolic_generators_verified_over_Z": "21 sl_2^7 + 7 quadrangle HW roots -> full 133D e_7",
+    "W_Q_I4": {
+      "W": 6384,
+      "beats_generic_8128_by": 1744,
+      "mismatches_455126": 0,
+      "common_denom": 1536
+    },
+    "W_Qomega_I4": {
+      "W": 5040,
+      "beats_generic_8128_by": 3088,
+      "mismatches_455126": 0,
+      "common_denom": 41472
+    }
+  },
+  "sha256_ledger": {
+    "r8_e6_border_W94_3prime_CERTIFIED.json": "6268b9af17453154baea40e7777ee0d6f99dce406bd6863a362a05f9bfa4751b",
+    "r8_e7_quartic_I4_exactQ_W6384_CERTIFIED.json": "ecf478cb08ad31a144b2c4f91837da4ef4648c901baae239e6eb12272eeb9306",
+    "r8_e7_quartic_I4_exactQomega_W5040_CERTIFIED.json": "0c267f89acf7cbda775c5116ef24261f29315ba65f4fb0d4fa8445819f4e9192",
+    "r8_exact_Q_Pf6_W44.json": "518808a14061e8d3bbb2015c36818c37b0ce1c4ec8ef6e38d017adcc7e62700f",
+    "r8_exact_Q_Zorn_det_W100.json": "3d2dd545671b933ee96ae4e2911255a094095d04082a2c4f8bd0a25e08be40be",
+    "r8_exact_Qi_Fano_det_W100.json": "ba7ce15118820390f08754485f93682f12053d1e5cfe23e5403a836244894642",
+    "r8_exact_Qi_J3H_det_W44.json": "e08161f8b4dec301662e7b2c9813ed2bb17d8cded869588b84c25c2333f39dcb",
+    "r8_exact_Qi_Sedenion_R81_CERTIFIED.json": "148ac67206bce58227c1289e8fe7a73a6242da9b425b15af2e34549a5e5223d3",
+    "r8_exact_Z_Zorn_R22_CERTIFIED.json": "40d705f3d9a24f323ae306044940d5f3fffe5aed4b01f68a9922b2acd1bf0b75",
+    "r8_exact_Zi_half_Octonion_R22_CERTIFIED.json": "97ec542ad387e8b0f8ca367713aec65e92465c4cee0fcd1e5a2c5332f0d08b6a",
+    "r8_exact_Zquarter_Sedenion_R104_CERTIFIED.json": "88ea8ea0461e84a62ad88813bdab500e4ce0e6c4dc1a2f4eada0f18a65ee8b0b",
+    "r8_flip_T_X7_zorn_F2.json": "ab67f55bd7a7aa018ca0ec91eb82d2a4e4954ccaf72946a9511cf7580bf1fd8d",
+    "r8_flip_T_X7_zorn_Z_B1.json": "ea0a5138070a2837dddb9cbd8465ee9783dcd4db10173bdabf6f212958672647",
+    "r8_flip_T_Zorn_Z_B1.json": "b9805c6e5f5903adf2d6e8ff831bae7e008dfc22947a592ed470ff0ed79014fb"
+  },
+  "total_wall_seconds": 55.18,
+  "all_gates_passed": true
+}
